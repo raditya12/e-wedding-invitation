@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buku panduan undangan digital Budi &amp; Ani</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@400;500&display=swap">
+<style>
+/* Ukuran A5. Satu .hal = satu halaman PDF. Ubah isi di sini, lalu jalankan buat-pdf.ps1 */
+@page{size:148mm 210mm;margin:0}
+:root{--em:#0F4A43;--deep:#0A2F2B;--night:#14110F;--gold:#D9B567;--cream:#F2EBDC;--paper:#FBF8F1;--sogan:#D8C3A5;--bata:#8A2F1C;--display:'Cormorant Garamond',Georgia,serif;
+--band:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 48 48'%3E%3Cdefs%3E%3Cg id='f'%3E%3Cg fill='%23D9B567'%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(0)'/%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(45)'/%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(90)'/%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(135)'/%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(180)'/%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(225)'/%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(270)'/%3E%3Cellipse cx='0' cy='-5' rx='1.7' ry='3.6' transform='rotate(315)'/%3E%3C/g%3E%3Ccircle r='1.6' fill='%23F2EBDC'/%3E%3C/g%3E%3C/defs%3E%3Crect width='48' height='48' fill='%234A2B18'/%3E%3Cg opacity='1'%3E%3Cg fill='none' stroke='%23D8C3A5'%3E%3Cpath stroke-width='1.6' d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath stroke-width='.7' d='M24 5L43 24L24 43L5 24Z'/%3E%3C/g%3E%3Cuse href='%23f' x='24' y='24'/%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' x='48'/%3E%3Cuse href='%23f' y='48'/%3E%3Cuse href='%23f' x='48' y='48'/%3E%3C/g%3E%3C/svg%3E");}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#cfc6b4;color:var(--deep);font:400 11.5pt/1.5 Jost,system-ui,sans-serif;counter-reset:hal}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0}
+.hal{counter-increment:hal;position:relative;width:148mm;height:210mm;overflow:hidden;background:var(--paper);padding:15mm 14mm 17mm;break-after:page;display:flex;flex-direction:column;gap:5mm}
+.hal:last-of-type{break-after:auto}
+.hal:not(.sampul)::after{content:counter(hal);position:absolute;bottom:7mm;right:14mm;font-size:10pt}
+.hal:not(.sampul)::before{content:"";position:absolute;left:0;right:0;top:0;height:5mm;background:var(--band) center/5mm 5mm repeat-x,#3A2215}
+h2{font:600 25pt/1.1 var(--display);color:var(--em);text-wrap:balance}
+h3{font-weight:500;font-size:12.5pt}
+b,strong{font-weight:500}
+.bagi{display:grid;grid-template-columns:54mm 1fr;gap:8mm;align-items:start}
+.gbr{display:block;width:100%;border:1px solid var(--sogan);border-radius:3mm}
+ol{padding:0;list-style:none;counter-reset:l;display:flex;flex-direction:column;gap:3.4mm}
+ol>li{counter-increment:l;position:relative;padding-left:9.5mm}
+ol>li::before{content:counter(l);position:absolute;left:0;top:.2mm;width:6.4mm;height:6.4mm;border-radius:50%;background:var(--bata);color:#fff;font-weight:500;font-size:10.5pt;line-height:6.4mm;text-align:center}
+.ingat{background:var(--cream);border:1px solid var(--sogan);border-radius:3mm;padding:3.6mm 4.5mm}
+.tumpuk{display:flex;flex-direction:column;gap:4mm}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;vertical-align:top;padding:2.7mm 0;border-top:1px solid var(--sogan);font-weight:400}
+tr:first-child>*{border-top:0}
+th{padding-right:5mm;font-weight:500}
+#ubah th{white-space:nowrap}
+.st{display:inline-block;white-space:nowrap;font-size:10.5pt;line-height:1.4;padding:.6mm 3mm;border:1px solid var(--em);border-radius:4mm}
+.st.t{background:#EADBB9}.st.h{background:var(--em);color:var(--cream)}.st.x{background:#F3DAD2;border-color:#8A1C1C;color:#701616}.st.p{background:#EADBB9;border-style:dashed}
+a{color:var(--em)}
+.isi td:last-child{text-align:right;width:12mm}.isi a{text-decoration:none;color:inherit}.isi td{padding:1.75mm 0}
+.garis{display:block;height:8mm;border-bottom:1px solid var(--deep)}
+.cek{list-style:none;padding:0;display:flex;flex-direction:column;gap:3mm}
+.cek li{position:relative;padding-left:9mm}.cek li::before{content:"";position:absolute;left:0;top:.9mm;width:4.4mm;height:4.4mm;border:1.4px solid var(--em);border-radius:1mm}
+.sampul{padding:0;background:var(--night);color:var(--cream);gap:0}
+.sampul img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.sampul::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,#14110F 30%,rgba(20,17,15,.75) 46%,rgba(20,17,15,0) 64%)}
+.sampul::after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:0;height:9mm;background:var(--band) center/9mm 9mm repeat-x,#3A2215;border-top:1px solid var(--gold)}
+.sampul div{position:relative;z-index:2;margin-top:auto;padding:0 14mm 21mm}
+.sampul h1{font:600 43pt/1 var(--display);color:var(--gold);margin-bottom:4mm}
+.sampul p{font-size:13pt}
+@media print{.hal{width:148.3mm}body{background:none}}
+@media screen{.hal{margin:6mm auto;box-shadow:0 2mm 8mm rgba(0,0,0,.2)}}
+</style>
+</head>
+<body>
+
+<section class="hal sampul"><img src="../undangan-nikah/img/cover.jpg" alt="Budi dan Ani berbusana beludru hitam bersulam emas">
+<div><h1>Buku panduan</h1><p>Mengelola undangan digital Budi &amp; Ani, dari menambah tamu sampai membaca konfirmasi kehadiran.</p></div></section>
+
+<section class="hal"><h2>Isi buku</h2>
+<table class="isi">
+<tr><td><a href="#singkat">Cara kerjanya</a></td><td>3</td></tr>
+<tr><td><a href="#masuk">Masuk ke dashboard</a></td><td>4</td></tr>
+<tr><td><a href="#angka">Membaca angka kehadiran</a></td><td>5</td></tr>
+<tr><td><a href="#satu">Menambah satu tamu</a></td><td>6</td></tr>
+<tr><td><a href="#banyak">Menambah banyak tamu</a></td><td>7</td></tr>
+<tr><td><a href="#kirim">Mengirim undangan</a></td><td>8</td></tr>
+<tr><td><a href="#status">Arti status tamu</a></td><td>9</td></tr>
+<tr><td><a href="#ubah">Mengubah dan menghapus tamu</a></td><td>10</td></tr>
+<tr><td><a href="#cari">Mencari tamu dan mengunduh Excel</a></td><td>11</td></tr>
+<tr><td><a href="#ucapan">Membaca ucapan</a></td><td>12</td></tr>
+<tr><td><a href="#pesan">Mengubah pesan WhatsApp</a></td><td>13</td></tr>
+<tr><td><a href="#tamu">Yang dilihat tamu</a></td><td>14</td></tr>
+<tr><td><a href="#masalah">Kalau ada masalah</a></td><td>15</td></tr>
+<tr><td><a href="#cek">Sebelum undangan disebar</a></td><td>16</td></tr>
+</table></section>
+
+<section class="hal" id="singkat"><h2>Cara kerjanya</h2>
+<p>Ada dua halaman. Tamu membuka <b>undangan</b>, sedangkan kamu mengurus semuanya dari <b>dashboard</b>.</p>
+<table>
+<tr><th>Undangan</th><td><a href="https://undangan.example.com/">undangan.example.com</a><br>Boleh dibuka siapa saja.</td></tr>
+<tr><th>Dashboard</th><td><a href="https://undangan.example.com/buattamu">undangan.example.com/buattamu</a><br>Dikunci password, khusus pengelola.</td></tr>
+</table>
+<h3>Urutannya</h3>
+<ol>
+<li>Masuk ke dashboard.</li>
+<li>Tambahkan nama tamu dan nomor WhatsApp-nya.</li>
+<li>Tekan <b>Kirim WA</b>. Pesan dan link sudah terisi, dan nama tamu muncul di undangannya.</li>
+<li>Tamu membuka undangan lalu mengisi konfirmasi kehadiran.</li>
+<li>Jawabannya masuk ke dashboard.</li>
+</ol>
+</section>
+
+<section class="hal" id="masuk"><h2>Masuk ke dashboard</h2>
+<div class="bagi"><img class="gbr" src="img/masuk.jpg" alt="Halaman masuk dashboard dengan kolom password">
+<div class="tumpuk"><ol>
+<li>Buka <b>undangan<wbr>.example.com/buattamu</b> di HP atau laptop.</li>
+<li>Ketik password.</li>
+<li>Tekan <b>Masuk</b>.</li>
+</ol>
+<p>Setelah itu kamu tidak perlu mengetik password lagi di perangkat yang sama selama 90 hari.</p>
+<p>Beberapa orang boleh mengelola bersama. Daftar tamunya sama di semua perangkat.</p></div></div>
+<div class="ingat"><b>Password</b> (tulis tangan di sini)<span class="garis"></span></div>
+<p>Jangan kirim buku yang sudah ada passwordnya ke tamu. Siapa pun yang punya password bisa melihat dan menghapus daftar tamu.</p>
+</section>
+
+<section class="hal" id="angka"><h2>Membaca angka kehadiran</h2>
+<div class="bagi"><img class="gbr" src="img/kartu.jpg" alt="Kartu angka di bagian atas dashboard, diberi nomor 1 sampai 4">
+<ol>
+<li><b>Total orang hadir</b> menjumlahkan semua orang yang akan datang. Pakai angka ini untuk katering dan kursi.</li>
+<li><b>Konfirmasi hadir</b> menghitung jawabannya. Satu jawaban bisa berisi beberapa orang.</li>
+<li><b>Undangan dibuat</b> adalah jumlah nama di daftar tamu.</li>
+<li><b>Perbarui</b> mengambil jawaban terbaru.</li>
+</ol></div>
+<p>Pada contoh ini ada 2 jawaban hadir. Satu orang menulis 4 tamu dan satu lagi 2 tamu, jadi total orang hadir 6.</p>
+<div class="ingat"><b>Angkanya perkiraan.</b> Tamu yang mengirim dua kali terhitung dua kali. Pilihan di form juga sudah terisi "Hadir" dari awal, jadi tamu bisa lupa menggantinya. Cek lagi di tab Ucapan sebelum memesan katering.</div>
+</section>
+
+<section class="hal" id="satu"><h2>Menambah satu tamu</h2>
+<img class="gbr" style="width:92mm" src="img/tambah.jpg" alt="Form tambah tamu, diberi nomor 1 sampai 4">
+<ol>
+<li>Isi <b>nama tamu</b> persis seperti yang ingin tampil di undangan, misalnya "Bapak Ahmad" atau "Keluarga Pak Joko".</li>
+<li>Isi <b>nomor WA</b>. Boleh diawali 08 atau +62, dan boleh dikosongkan.</li>
+<li>Tekan <b>Tambah</b>. Nama langsung muncul di daftar bawah.</li>
+<li><b>Ambil dari kontak HP</b> untuk memilih beberapa kontak sekaligus. Tombol ini hanya muncul di HP yang mendukung, umumnya Android dengan Chrome.</li>
+</ol>
+</section>
+
+<section class="hal" id="banyak"><h2>Menambah banyak tamu</h2>
+<img class="gbr" style="width:92mm" src="img/banyak.jpg" alt="Empat nama tamu ditulis sekaligus, satu nama per baris">
+<p>Tulis semuanya di kolom <b>Nama tamu</b>, satu orang per baris. Kalau ada nomornya, tulis setelah koma. Lalu tekan <b>Tambah</b>.</p>
+<h3>Dari Excel</h3>
+<ol>
+<li>Susun dua kolom: nama di kiri, nomor WA di kanan.</li>
+<li>Blok kedua kolom itu, lalu salin.</li>
+<li>Tempel di kolom <b>Nama tamu</b>, lalu tekan <b>Tambah</b>.</li>
+</ol>
+<div class="ingat">Tamu dengan nama dan nomor yang sama tidak akan masuk dua kali.</div>
+</section>
+
+<section class="hal" id="kirim"><h2>Mengirim undangan</h2>
+<div class="bagi"><img class="gbr" src="img/daftar.jpg" alt="Daftar tamu dengan tombol Kirim WA dan Lainnya">
+<div class="tumpuk"><ol>
+<li>Cari nama tamu di daftar.</li>
+<li>Tekan <b>Kirim WA</b>. WhatsApp terbuka dengan pesan yang sudah jadi.</li>
+<li>Tekan kirim di WhatsApp.</li>
+<li>Kembali ke dashboard untuk tamu berikutnya.</li>
+</ol>
+<p>Kalau nomornya kosong, WhatsApp akan memintamu memilih penerima.</p>
+<p>Pengiriman dilakukan satu per satu, tidak bisa sekaligus ke semua tamu.</p></div></div>
+<div class="ingat"><b>Batal mengirim?</b> Status berubah begitu tombol ditekan, walaupun pesannya tidak jadi dikirim. Kembalikan lewat <b>Lainnya</b>, lalu <b>Tandai belum dikirim</b>.</div>
+</section>
+
+<section class="hal" id="status"><h2>Arti status tamu</h2>
+<table>
+<tr><th><span class="st">Belum dikirim</span></th><td>Nama sudah ada di daftar, undangannya belum dikirim.</td></tr>
+<tr><th><span class="st t">Menunggu jawaban</span></th><td>Sudah dikirim, tamu belum mengisi konfirmasi.</td></tr>
+<tr><th><span class="st h">Hadir</span></th><td>Tamu menjawab akan datang.</td></tr>
+<tr><th><span class="st x">Tidak bisa hadir</span></th><td>Tamu menjawab tidak bisa datang.</td></tr>
+<tr><th><span class="st p">Belum pasti</span></th><td>Tamu belum bisa memastikan. Tanyakan lagi mendekati hari H.</td></tr>
+</table>
+<h3>Statusnya masih menunggu, padahal sudah menjawab</h3>
+<p>Dashboard mencocokkan jawaban lewat <b>nama</b>. Kalau tamu mengganti nama di form, jawabannya tidak tersambung ke daftar.</p>
+<p>Contohnya, kamu mengundang "Keluarga Pak Joko", tetapi formnya diisi "Pak Joko". Jawabannya tetap terhitung dan bisa dibaca di tab Ucapan.</p>
+<div class="ingat">Supaya tersambung, ubah nama di daftar menjadi sama dengan nama yang ditulis tamu. Caranya ada di halaman berikutnya.</div>
+</section>
+
+<section class="hal" id="ubah"><h2>Mengubah dan menghapus tamu</h2>
+<div class="bagi"><img class="gbr" src="img/lainnya.jpg" alt="Menu Lainnya terbuka, berisi kolom nama, nomor, dan empat tombol">
+<div class="tumpuk"><p>Tekan <b>Lainnya</b> di nama tamu untuk membuka pilihan ini.</p>
+<p>Untuk memperbaiki nama atau nomor, ganti isinya lalu ketuk di luar kolom. Perubahan tersimpan sendiri.</p></div></div>
+<table>
+<tr><th>Salin pesan</th><td>Menyalin pesan lengkap, untuk dikirim lewat aplikasi selain WhatsApp.</td></tr>
+<tr><th>Salin link</th><td>Menyalin link undangan milik tamu itu saja.</td></tr>
+<tr><th>Tandai</th><td>Mengubah status sudah atau belum dikirim secara manual.</td></tr>
+<tr><th>Hapus</th><td>Menghapus tamu dari daftar di semua perangkat. Tidak bisa dibatalkan.</td></tr>
+</table>
+<div class="ingat">Kalau nama diganti setelah undangan terkirim, link lama tetap menampilkan nama lama. Kirim ulang supaya tamu mendapat nama yang benar.</div>
+</section>
+
+<section class="hal" id="cari"><h2>Mencari tamu dan mengunduh Excel</h2>
+<img class="gbr" style="width:78mm" src="img/cari.jpg" alt="Kolom cari tamu, pilihan status, dan tombol Download Excel">
+<table>
+<tr><th>Undangan terkirim</th><td>Berapa undangan yang sudah dikirim dari seluruh daftar.</td></tr>
+<tr><th>Cari tamu</th><td>Ketik sebagian nama atau nomor.</td></tr>
+<tr><th>Tampilkan</th><td>Pilih satu status. "Belum dikirim" memudahkan melanjutkan pengiriman, "Menunggu jawaban" untuk tamu yang perlu diingatkan.</td></tr>
+<tr><th>Download Excel</th><td>Mengunduh semua tamu berisi nama, nomor WA, status, dan link undangan.</td></tr>
+</table>
+<p>Unduh Excel sesekali sebagai cadangan daftar tamu.</p>
+</section>
+
+<section class="hal" id="ucapan"><h2>Membaca ucapan</h2>
+<div class="bagi"><img class="gbr" src="img/ucapan.jpg" alt="Tab Ucapan berisi empat contoh jawaban tamu">
+<div class="tumpuk"><p>Buka tab <b>Ucapan</b> untuk membaca jawaban dan doa dari tamu. Yang terbaru ada di atas.</p>
+<p>Keterangan <b>"tidak ada di daftar tamu"</b> berarti nama yang ditulis berbeda dengan nama di daftarmu, atau orang itu memang belum kamu masukkan.</p>
+<p>Kalau satu tamu menjawab beberapa kali, status di daftar mengikuti jawaban terakhir.</p></div></div>
+<div class="ingat"><b>Ucapan juga tampil di undangan</b> dan bisa dibaca semua tamu. Kalau ada yang tidak pantas, minta pembuat undangan menyembunyikannya, karena dashboard belum punya tombol untuk itu.</div>
+</section>
+
+<section class="hal" id="pesan"><h2>Mengubah pesan WhatsApp</h2>
+<div class="bagi"><img class="gbr" src="img/atur.jpg" alt="Tab Pengaturan berisi teks pesan WhatsApp dan alamat undangan">
+<div class="tumpuk"><ol>
+<li>Buka tab <b>Pengaturan</b>.</li>
+<li>Ubah teksnya. Perubahan tersimpan sendiri.</li>
+<li>Coba kirim ke nomormu sendiri dulu.</li>
+</ol>
+<p>Jangan hapus <b>{nama}</b> dan <b>{link}</b>. Keduanya berubah menjadi nama dan link tiap tamu.</p>
+<p><b>Alamat undangan</b> tidak perlu diubah.</p></div></div>
+<div class="ingat"><b>Hanya berlaku di perangkat itu.</b> Berbeda dengan daftar tamu, teks pesan tidak ikut pindah ke HP lain. Kalau ada beberapa pengelola, salin teksnya ke perangkat masing-masing.</div>
+</section>
+
+<section class="hal" id="tamu"><h2>Yang dilihat tamu</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:7mm;align-items:start"><img class="gbr" src="img/sampul.jpg" alt="Sampul undangan bertuliskan Kepada Yth. Bapak Ahmad"><img class="gbr" src="img/form.jpg" alt="Form ucapan dan konfirmasi dengan nama yang sudah terisi"></div>
+<p>Setelah menekan <b>Buka Undangan</b>, tamu mendengar musik dan bisa melihat jadwal, peta, foto, serta nomor rekening untuk kado. Musik bisa dimatikan lewat tombol di kanan bawah.</p>
+<p>Nama di form sudah terisi dari link. Tamu tinggal memilih kehadiran, jumlah orang, menulis ucapan, lalu menekan <b>Kirim ucapan</b>.</p>
+</section>
+
+<section class="hal" id="masalah"><h2>Kalau ada masalah</h2>
+<table>
+<tr><th style="width:46mm">Password ditolak</th><td>Periksa ejaannya. Huruf besar dan kecil tidak berpengaruh.</td></tr>
+<tr><th>"Sesi habis"</th><td>Muat ulang halaman, lalu masuk lagi.</td></tr>
+<tr><th>"Daftar belum tersimpan ke server"</th><td>Daftarmu masih aman di perangkat itu. Periksa internet, lalu tekan Perbarui.</td></tr>
+<tr><th>Angka tertulis "–"</th><td>Data belum bisa dimuat. Periksa internet, lalu tekan Perbarui.</td></tr>
+<tr><th>WhatsApp membuka nomor yang salah</th><td>Tekan Lainnya, perbaiki nomornya, lalu kirim ulang.</td></tr>
+<tr><th>Undangan bertuliskan "Tamu undangan"</th><td>Link yang dibuka tidak memuat nama. Kirim lagi lewat tombol Kirim WA, atau pakai Salin link.</td></tr>
+<tr><th>Tombol ambil kontak tidak ada</th><td>HP atau browsernya tidak mendukung. Ketik namanya, atau tempel dari Excel.</td></tr>
+</table>
+</section>
+
+<section class="hal" id="cek"><h2>Sebelum undangan disebar</h2>
+<ul class="cek">
+<li>Kirim satu undangan ke nomormu sendiri, lalu buka linknya.</li>
+<li>Periksa ejaan nama, tanggal, dan jam acara.</li>
+<li>Tekan <b>Buka Google Maps</b> dan pastikan titiknya benar.</li>
+<li>Cocokkan nomor rekening di bagian kado.</li>
+<li>Isi form sebagai percobaan, lalu lihat apakah masuk ke tab Ucapan.</li>
+<li>Minta pembuat undangan menghapus ucapan percobaan itu.</li>
+</ul>
+<h3>Yang harus lewat pembuat undangan</h3>
+<p>Dashboard hanya mengatur tamu dan pesan. Hubungi pembuat undangan untuk mengubah foto, lagu, jadwal, lokasi, rekening, password, atau menyembunyikan ucapan.</p>
+<div class="ingat"><b>Kontak pembuat undangan</b><span class="garis"></span></div>
+</section>
+</body>
+</html>

@@ -1,0 +1,4 @@
+siap-upload/
+.vercel*/
+.env*
+*.mp3

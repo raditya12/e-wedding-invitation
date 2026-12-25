@@ -7,7 +7,7 @@ Dibuat dengan HTML, CSS, dan JavaScript tanpa framework, database Supabase, dan 
 
 | Sampul | Konfirmasi | Dashboard | Daftar tamu |
 |---|---|---|---|
-| <img src="panduan/img/sampul.jpg" width="190" alt="Sampul undangan"> | <img src="panduan/img/form.jpg" width="190" alt="Form konfirmasi kehadiran"> | <img src="panduan/img/kartu.jpg" width="190" alt="Kartu rekap kehadiran"> | <img src="panduan/img/daftar.jpg" width="190" alt="Daftar tamu dan statusnya"> |
+| <img src="panduan/img/sampul.jpg" width="190" alt="Sampul undangan"> | <img src="panduan/img/form.jpg" width="190" alt="Form konfirmasi kehadiran"> | <img src="panduan/img/rekap.jpg" width="190" alt="Kartu rekap kehadiran"> | <img src="panduan/img/daftar.jpg" width="190" alt="Daftar tamu dan statusnya"> |
 
 ---
 
@@ -53,7 +53,11 @@ Pengelola                               Tamu
 Akses data dashboard:
 
 ```
-Browser ──► middleware.js (Vercel, cek password) ──► fungsi admin_tamu (Supabase, cek kunci) ──► tabel tamu
+Browser
+   │
+   ├─ middleware.js (Vercel)       cek password
+   ├─ fungsi admin_tamu (Supabase) cek kunci
+   └─ tabel tamu
 ```
 
 ---
